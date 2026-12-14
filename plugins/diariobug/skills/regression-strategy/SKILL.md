@@ -134,6 +134,11 @@ Choosing well what to run is worth little if what runs is not trustworthy:
 - Every flaky test goes to **quarantine**, out of the main run, so it does not block anyone.
 - Quarantine has a limit. *Default (experience):* 14 days; if nobody fixes it, the test is
   deleted. A test that lies is worse than none.
+- A gate that ran nothing fails. Zero tests collected, every test skipped, or a comparison
+  that never executed reports the same "no failures" as a clean run; the gate checks how
+  many tests ran (or items were compared) and fails on zero or on a sharp drop from the last
+  run. When the selection picks no tests for a change to code, treat it as a defect in the
+  selection until shown otherwise, not as a pass.
 - Prune: delete tests of features that no longer exist; rewrite tests that break on every
   internal change although the behavior did not change. Periodic reviews (or mutation
   testing, where available) help delete obsolete test code with confidence.

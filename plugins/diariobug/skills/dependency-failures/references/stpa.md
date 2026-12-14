@@ -82,13 +82,20 @@ pass, because this is where most incidents hide. For every feedback path ask:
 | Type | Question | Software examples |
 |---|---|---|
 | **Missing** | Does the controller ever learn this? | no alert on crash rate per dependency; vendor dashboard watches servers only |
-| **Wrong or corrupt** | Can it arrive malformed, misleading or for the wrong thing? | a success status with invalid content; a health check that passes while users fail |
+| **Wrong or corrupt** | Can it arrive malformed, misleading or for the wrong thing? | a success status with invalid content; a health check that passes while users fail; a well-formed reply that is empty or incomplete (an export that lists no records because a filter dropped them), which no schema check rejects; a validation that reports zero mismatches because it compared nothing |
 | **Late or out of order** | Does it arrive after it was needed? | crash reports uploaded on the next launch; metrics aggregated hourly |
 | **Stale or stops** | Can the controller keep acting on an old value? | cached last-known config never refreshed; a silent webhook stream taken as "nothing happened" |
 | **Received but not acted on** | Does the signal arrive and change nothing? | a truncation warning logged while the cut output is used; a cost total printed with no budget; a fallback recorded in a log line nobody reads |
 
 The last row is the commonest in practice: the signal exists, so the team believes it is
 covered, but no control action is connected to it.
+
+Two cases of **Wrong** pass every format check and deserve a deliberate question. *Valid but
+empty:* when our code acts on the absence of something (a record missing from a list means
+"delete it", "unsubscribe them", "revoke it"), an empty or truncated reply is read as a
+command. *A check that cannot fail:* a monitor or validation that only counts failures
+reports "zero" both when everything matched and when nothing was compared; ask what it
+reports when it evaluates nothing.
 
 ### Replies are feedback
 

@@ -27,6 +27,11 @@ time-consuming, costly, and riskier"):
 - The environments the plan needs exist (test database, provider sandbox, fixtures). A row
   whose environment is missing goes to "not covered"; it is not replaced by a mock that
   tests nothing.
+- The plan says how each environment differs from production in configuration (filters,
+  flags, permissions, data volume and kind), and checks the list against what the change
+  touches. A test run where the changed piece is configured differently tests another
+  system: run it with production's configuration of that piece, or its row goes to "not
+  covered" with that reason.
 
 **3–4. Risks, levels, types.** Core 2 and 3. Read the project's existing tests first for its
 conventions: framework, folders, markers for integration and end-to-end tests, fixtures, how

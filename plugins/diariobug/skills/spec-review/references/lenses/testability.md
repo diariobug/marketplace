@@ -23,7 +23,10 @@ show is done.
    replaced or controlled in tests; there is a way to put the system in the state a test needs.
 7. **Test data:** the data the tests need exists, can be created, and does not depend on
    production.
-8. **Environments:** the environments the tests need are named, and exist or are planned.
+8. **Environments:** the environments the tests need are named, and exist or are planned, and
+   the artifact says how they are configured differently from production (filters, flags,
+   permissions, data). A difference in the piece the change touches means the tests there
+   check another system.
 9. **Failure paths:** error and degraded behaviour is specified well enough to be tested, not
    only the happy path.
 10. **Exit criteria:** for a test plan, when testing is done is decided in advance and

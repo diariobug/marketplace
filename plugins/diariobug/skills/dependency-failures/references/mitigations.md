@@ -6,6 +6,7 @@ what each choice does **not** protect against. Notes per system kind are in `sys
 | Causal factor in the scenario | Principles that address it |
 |---|---|
 | Bad content arrives (malformed, missing, wrong type, oversized) | P1, P4 |
+| Well-formed content that is empty, truncated or implausible | P11, P6 |
 | Failure happens inside code we don't own | P2, P5, P9 |
 | Slowness or unavailability | P3, P4, P2 |
 | Retries or load amplify the problem | P3 |
@@ -13,6 +14,7 @@ what each choice does **not** protect against. Notes per system kind are in `sys
 | Credentials, quotas, rate limits, billing | P8 |
 | Nobody on our side finds out, or finds out late | P6 |
 | People cannot act fast enough | P5, P10 |
+| Our code deletes, overwrites or revokes based on what a dependency reports | P11, P6 |
 
 ## P1. Validate at the boundary, in code you own
 Parse what crosses into your code into types you trust, and reject or discard what does not fit:
@@ -76,6 +78,18 @@ running the dependency (P5) help against those. Saying so prevents false protect
 Make the dependency identifiable in stack traces and logs; know where the vendor reports
 incidents; decide in advance who chooses between waiting, switching off and releasing — and how
 long a release takes on this platform.
+
+## P11. Bound what you destroy on someone else's word
+When our code deletes, overwrites or revokes because a dependency's data says so (a record no
+longer listed, a flag turned off, a balance at zero), an empty or truncated reply turns into
+mass destruction that passes every format check (P1 validates shape, not plausibility). Before
+acting: compare the size of the input and of the planned action with the last run, and stop
+and alert when they jump (a cap per run, a threshold as a share of the total, automatic abort);
+run a new or changed job in dry-run first (it reports what it would do without doing it) and
+review that report; keep what you remove recoverable for a while (soft delete, versioning,
+a retention window).
+*Does not protect against:* a slow drift that stays under the threshold on every run, and data
+that is wrong but plausible in size.
 
 ## If you are the vendor
 The same analysis, from the other side of the boundary:

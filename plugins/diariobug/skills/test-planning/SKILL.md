@@ -68,7 +68,9 @@ at risk) and give each a level, high, medium or low, from its likelihood and its
 regression testing "confirms that no adverse consequences have been caused by a change"
 (§2.2.3), and requirements are usually silent about what a change must keep. Its expected
 result is the previous behavior, confirmed by the user, because the old behavior can be the
-defect.
+defect. A change to data or to where it comes from (a migration, a new source, an export's
+configuration) puts every process that reads that data in scope, even when its code did not
+change: that is maintenance testing (§2.3), and the consumer is where the change shows.
 
 **3. Place each risk at the earliest level that can see it, and give it a type.** Lower and
 the test cannot see the defect; higher and it costs more to find and to trace. Level and
@@ -110,6 +112,8 @@ is how this skill keeps them small.
   unusable reply, retry and its cost), not the judgment. Judgment is evaluated with a
   recorded real run, listed as evidence, not as a test.
 - A test that has never failed proves nothing.
+- A check reports how many items it evaluated, not only how many failed. Zero evaluated is a
+  failure, not a pass: "no mismatches" over nothing compared looks exactly like success.
 - Branch coverage is measured on what changed or what is assessed, never as one number for
   the project.
 
