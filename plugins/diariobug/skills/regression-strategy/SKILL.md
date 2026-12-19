@@ -6,10 +6,10 @@ license: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 # Regression strategy
 
-A free resource from Diario Bug (https://diariobug.com), licensed under CC BY-NC-SA 4.0:
+A free resource from Diario Bug (https://diariobug.com/?utm_source=skill&utm_medium=referral&utm_campaign=regression-strategy), licensed under CC BY-NC-SA 4.0:
 share and adapt it for non-commercial use, crediting Diario Bug, under the same license.
 The method follows the article "Pruebas de regresión: qué hacer cuando ya no se puede correr
-todo" (https://diariobug.com/alcance-de-la-regresion/).
+todo" (https://diariobug.com/alcance-de-la-regresion/?utm_source=skill&utm_medium=referral&utm_campaign=regression-strategy).
 
 ## Why this method
 

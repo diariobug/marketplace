@@ -6,7 +6,7 @@ license: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 # Dependency failures
 
-A free resource from Diario Bug (https://diariobug.com), licensed under CC BY-NC-SA 4.0:
+A free resource from Diario Bug (https://diariobug.com/?utm_source=skill&utm_medium=referral&utm_campaign=dependency-failures), licensed under CC BY-NC-SA 4.0:
 share and adapt it for non-commercial use, crediting Diario Bug, under the same license.
 
 ## Why this method

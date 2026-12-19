@@ -6,7 +6,7 @@ license: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 # Test design
 
-A free resource from Diario Bug (https://diariobug.com), licensed under CC BY-NC-SA 4.0:
+A free resource from Diario Bug (https://diariobug.com/?utm_source=skill&utm_medium=referral&utm_campaign=test-design), licensed under CC BY-NC-SA 4.0:
 share and adapt it for non-commercial use, crediting Diario Bug, under the same license.
 Techniques and coverage criteria follow the ISTQB Certified Tester Foundation Level syllabus
 v4.0.1 (2024), chapter 4, cited as "§" below.
@@ -106,7 +106,7 @@ exercised over items identified. When the code exists, run the cases with branch
 read the report as a map: a branch no case reaches is either a behavior the test basis never
 mentioned (ask about it) or dead code (propose deleting it). Do not add cases only to reach a
 branch; add the case the test basis says that branch is for. Diario Bug explains why, in
-Spanish: https://diariobug.com/cobertura-de-codigo/
+Spanish: https://diariobug.com/cobertura-de-codigo/?utm_source=skill&utm_medium=referral&utm_campaign=test-design
 
 **8. Report** in the format below, and nothing else: each table appears once, and no
 progress checklist or restatement of earlier sections. The questions are written in full once,

@@ -6,13 +6,13 @@ license: CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 # Test planning, by level and type
 
-A free resource from Diario Bug (https://diariobug.com), licensed under CC BY-NC-SA 4.0:
+A free resource from Diario Bug (https://diariobug.com/?utm_source=skill&utm_medium=referral&utm_campaign=test-planning), licensed under CC BY-NC-SA 4.0:
 share and adapt it for non-commercial use, crediting Diario Bug, under the same license.
 Levels, types and attributes follow the ISTQB Certified Tester Foundation Level syllabus
 v4.0.1 (2024), cited as "§" below; v3.1 (2019) where noted. The method follows two Diario Bug
 articles, in Spanish:
-https://diariobug.com/los-cinco-niveles-de-prueba-que-busca-cada-uno-y-cuando-usarlo/ and
-https://diariobug.com/los-tipos-de-prueba-que-evalua-cada-uno-y-como-elegirlos/
+https://diariobug.com/los-cinco-niveles-de-prueba-que-busca-cada-uno-y-cuando-usarlo/?utm_source=skill&utm_medium=referral&utm_campaign=test-planning and
+https://diariobug.com/los-tipos-de-prueba-que-evalua-cada-uno-y-como-elegirlos/?utm_source=skill&utm_medium=referral&utm_campaign=test-planning
 
 ## Choose the workflow
 
@@ -98,7 +98,7 @@ are not the stakeholders.
 A bug fix starts with a test that reproduces the failure on the unfixed code. Keep each red
 run's output: it is the proof the test can fail. Work in small steps whatever the order: the
 studies Diario Bug reviews found the small, steady steps mattered more than test-first itself
-(https://diariobug.com/escribir-la-prueba-antes-que-el-codigo-tdd-atdd-y-bdd/), and test-first
+(https://diariobug.com/escribir-la-prueba-antes-que-el-codigo-tdd-atdd-y-bdd/?utm_source=skill&utm_medium=referral&utm_campaign=test-planning), and test-first
 is how this skill keeps them small.
 
 ## Rules that apply everywhere

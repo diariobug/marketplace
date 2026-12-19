@@ -35,7 +35,7 @@ omission (§4.3.3).
 nobody programmed, and a defect that only shows on a particular path through several
 decisions. A high number is a map of what ran, not a grade, and a test with no assertion on the
 result counts as covered. Diario Bug explains it with a worked example, in Spanish:
-https://diariobug.com/cobertura-de-codigo/
+https://diariobug.com/cobertura-de-codigo/?utm_source=skill&utm_medium=referral&utm_campaign=test-design
 
 **Decisions with several conditions (MC/DC).** In `a or b`, branch coverage is met by one case
 where `a` is true and one where nothing is: `b` never decides, and a defect in `b` passes.
